@@ -17,7 +17,7 @@ def raiz_ecuacion_segundo_grado(a, b, c):
         elif discriminante < 0:
             x1 = (-b + sqrt(-discriminante) * 1j) / (2*a)
             x2 = (-b - sqrt(-discriminante) * 1j) / (2*a)
-            return x1, x2
+            return int(x1), int(x2)
 
     except ZeroDivisionError:
         return None
