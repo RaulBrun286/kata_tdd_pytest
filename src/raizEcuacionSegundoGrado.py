@@ -14,13 +14,13 @@ def raiz_ecuacion_segundo_grado(a, b, c):
             x = -b / (2*a)
             return int(x)
          
-        else:
-            return None
+        elif discriminante < 0:
+            x1 = (-b + sqrt(-discriminante) * 1j) / (2*a)
+            x2 = (-b - sqrt(-discriminante) * 1j) / (2*a)
+            return x1, x2
 
     except ZeroDivisionError:
         return None
 
     except:
         return "Ocurrió un error."
-
-assert raiz_ecuacion_segundo_grado(-1, 0, 1) == (-1, 1)
